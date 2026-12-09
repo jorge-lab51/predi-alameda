@@ -176,6 +176,990 @@
      "coord": null
     }
    ]
+  },
+  {
+   "dia": 7,
+   "nombre": "LUNES",
+   "nota": "",
+   "actividades": [
+    {
+     "hora": "09:30",
+     "capitan": "Francisco Vilchez",
+     "grupo": "Grupo general",
+     "direccion": "Domeyko 2477 Depto. 851 (Familia Vilches)",
+     "territorio": "32",
+     "tipo": "predicacion",
+     "calles": false,
+     "terr": [
+      32
+     ],
+     "mapsq": "Domeyko 2477 Depto. 851, Santiago, Chile",
+     "coord": null
+    },
+    {
+     "hora": "19:00-21:00",
+     "capitan": "Sin capitán",
+     "grupo": "Cartas por Zoom",
+     "direccion": "",
+     "territorio": "",
+     "tipo": "cartas",
+     "calles": false,
+     "terr": [],
+     "mapsq": "",
+     "coord": null
+    }
+   ]
+  },
+  {
+   "dia": 8,
+   "nombre": "MARTES",
+   "nota": "",
+   "actividades": [
+    {
+     "hora": "11:00",
+     "capitan": "Cristian Rozas",
+     "grupo": "Grupo general",
+     "direccion": "Av. España 613 Dpto. 724 (Familia Rozas)",
+     "territorio": "28,30",
+     "tipo": "predicacion",
+     "calles": false,
+     "terr": [
+      28,
+      30
+     ],
+     "mapsq": "Av. España 613 Dpto. 724, Santiago, Chile",
+     "coord": null
+    },
+    {
+     "hora": "17:00",
+     "capitan": "Sin capitán",
+     "grupo": "Cartas",
+     "direccion": "Ingrid Olivares Echaurren 301 Dpto 43 D",
+     "territorio": "",
+     "tipo": "cartas",
+     "calles": false,
+     "terr": [],
+     "mapsq": "Ingrid Olivares Echaurren 301 Dpto 43 D, Santiago, Chile",
+     "coord": null
+    },
+    {
+     "hora": "19:00",
+     "capitan": "Francisco Carrasco",
+     "grupo": "Grupo general",
+     "direccion": "Ingrid Olivares Echaurren 301 Dpto 43 D",
+     "territorio": "9",
+     "tipo": "predicacion",
+     "calles": false,
+     "terr": [
+      9
+     ],
+     "mapsq": "Ingrid Olivares Echaurren 301 Dpto 43 D, Santiago, Chile",
+     "coord": null
+    }
+   ]
+  },
+  {
+   "dia": 9,
+   "nombre": "MIERCOLES",
+   "nota": "",
+   "actividades": [
+    {
+     "hora": "09:30",
+     "capitan": "José Tuarez",
+     "grupo": "Grupo general",
+     "direccion": "Gorbea 2058 (Familia Palacios)",
+     "territorio": "18",
+     "tipo": "predicacion",
+     "calles": false,
+     "terr": [
+      18
+     ],
+     "mapsq": "Gorbea 2058, Santiago, Chile",
+     "coord": null
+    }
+   ]
+  },
+  {
+   "dia": 10,
+   "nombre": "JUEVES",
+   "nota": "",
+   "actividades": [
+    {
+     "hora": "09:30",
+     "capitan": "Jorge Morales",
+     "grupo": "Grupo general",
+     "direccion": "Club Hípico 421 Depto 707 (Hna Alicia Cisternas)",
+     "territorio": "17",
+     "tipo": "predicacion",
+     "calles": false,
+     "terr": [
+      17
+     ],
+     "mapsq": "Club Hípico 421 Depto 707, Santiago, Chile",
+     "coord": null
+    },
+    {
+     "hora": "19:00",
+     "capitan": "Francisco Carrasco",
+     "grupo": "Grupo general",
+     "direccion": "Almirante Latorre / Gay",
+     "territorio": "22",
+     "tipo": "predicacion",
+     "calles": false,
+     "terr": [
+      22
+     ],
+     "mapsq": "Almirante Latorre / Gay, Santiago, Chile",
+     "coord": [
+      -33.4551,
+      -70.66423
+     ]
+    }
+   ]
+  },
+  {
+   "dia": 11,
+   "nombre": "VIERNES",
+   "nota": "",
+   "actividades": [
+    {
+     "hora": "09:30",
+     "capitan": "Juan Eduardo Espinoza",
+     "grupo": "Grupo general",
+     "direccion": "San Vicente / Antofagasta",
+     "territorio": "33",
+     "tipo": "predicacion",
+     "calles": false,
+     "terr": [
+      33
+     ],
+     "mapsq": "San Vicente / Antofagasta, Santiago, Chile",
+     "coord": [
+      -33.46654,
+      -70.67561
+     ]
+    },
+    {
+     "hora": "19:00",
+     "capitan": "Keudis Andrade",
+     "grupo": "Grupo general",
+     "direccion": "San Vicente / Antofagasta",
+     "territorio": "34",
+     "tipo": "predicacion",
+     "calles": false,
+     "terr": [
+      34
+     ],
+     "mapsq": "San Vicente / Antofagasta, Santiago, Chile",
+     "coord": [
+      -33.46654,
+      -70.67561
+     ]
+    }
+   ]
+  },
+  {
+   "dia": 12,
+   "nombre": "SABADO",
+   "nota": "Día del precursor",
+   "actividades": [
+    {
+     "hora": "08:00",
+     "capitan": "Keudis Andrade",
+     "grupo": "Grupo general",
+     "direccion": "",
+     "territorio": "",
+     "tipo": "predicacion",
+     "calles": false,
+     "terr": [],
+     "mapsq": "",
+     "coord": null
+    },
+    {
+     "hora": "10:00",
+     "capitan": "Guillermo Naveas",
+     "grupo": "Grupo general",
+     "direccion": "Av. España 613 Dpto. 724 (Familia Rozas)",
+     "territorio": "20,21",
+     "tipo": "predicacion",
+     "calles": false,
+     "terr": [
+      20,
+      21
+     ],
+     "mapsq": "Av. España 613 Dpto. 724, Santiago, Chile",
+     "coord": null
+    },
+    {
+     "hora": "14:00",
+     "capitan": "Mervin Martínez",
+     "grupo": "Grupo general",
+     "direccion": "Sazié / Av España",
+     "territorio": "8",
+     "tipo": "predicacion",
+     "calles": false,
+     "terr": [
+      8
+     ],
+     "mapsq": "Sazié / Av España, Santiago, Chile",
+     "coord": [
+      -33.45159,
+      -70.66981
+     ]
+    }
+   ]
+  },
+  {
+   "dia": 13,
+   "nombre": "DOMINGO",
+   "nota": "",
+   "actividades": [
+    {
+     "hora": "12:00",
+     "capitan": "Raúl Varas",
+     "grupo": "Grupo general",
+     "direccion": "Salón Salvador San Fuentes 2493",
+     "territorio": "CALLES",
+     "tipo": "predicacion",
+     "calles": true,
+     "terr": [],
+     "mapsq": "Salón Salvador San Fuentes 2493, Santiago, Chile",
+     "coord": [
+      -33.45174,
+      -70.67521
+     ]
+    }
+   ]
+  },
+  {
+   "dia": 14,
+   "nombre": "LUNES",
+   "nota": "",
+   "actividades": [
+    {
+     "hora": "09:30",
+     "capitan": "Mervin Martínez",
+     "grupo": "Grupo general",
+     "direccion": "Latorre / Blanco",
+     "territorio": "27",
+     "tipo": "predicacion",
+     "calles": false,
+     "terr": [
+      27
+     ],
+     "mapsq": "Latorre / Blanco, Santiago, Chile",
+     "coord": [
+      -33.45698,
+      -70.66404
+     ]
+    },
+    {
+     "hora": "19:00-21:00",
+     "capitan": "Cristian Rozas",
+     "grupo": "Cartas por Zoom",
+     "direccion": "",
+     "territorio": "",
+     "tipo": "cartas",
+     "calles": false,
+     "terr": [],
+     "mapsq": "",
+     "coord": null
+    }
+   ]
+  },
+  {
+   "dia": 15,
+   "nombre": "MARTES",
+   "nota": "",
+   "actividades": [
+    {
+     "hora": "09:30",
+     "capitan": "Eduardo Muñoz",
+     "grupo": "Grupo general",
+     "direccion": "Antofagasta / San Alfonso",
+     "territorio": "35",
+     "tipo": "predicacion",
+     "calles": false,
+     "terr": [
+      35
+     ],
+     "mapsq": "Antofagasta / San Alfonso, Santiago, Chile",
+     "coord": [
+      -33.46646,
+      -70.67304
+     ]
+    },
+    {
+     "hora": "17:00",
+     "capitan": "Sin capitán",
+     "grupo": "Cartas",
+     "direccion": "Las Fucsias 2119 (Familia Carrero)",
+     "territorio": "",
+     "tipo": "cartas",
+     "calles": false,
+     "terr": [],
+     "mapsq": "Las Fucsias 2119, Santiago, Chile",
+     "coord": null
+    },
+    {
+     "hora": "19:00",
+     "capitan": "Raúl Palacios",
+     "grupo": "Grupo general",
+     "direccion": "Las Fucsias 2119 (Familia Carrero)",
+     "territorio": "58",
+     "tipo": "predicacion",
+     "calles": false,
+     "terr": [
+      58
+     ],
+     "mapsq": "Las Fucsias 2119, Santiago, Chile",
+     "coord": null
+    }
+   ]
+  },
+  {
+   "dia": 16,
+   "nombre": "MIERCOLES",
+   "nota": "",
+   "actividades": [
+    {
+     "hora": "09:30",
+     "capitan": "Eduardo Muñoz",
+     "grupo": "Grupo general",
+     "direccion": "Gaspar de la Barrera / Sta. Margarita",
+     "territorio": "39",
+     "tipo": "predicacion",
+     "calles": false,
+     "terr": [
+      39
+     ],
+     "mapsq": "Gaspar de la Barrera / Sta. Margarita, Santiago, Chile",
+     "coord": [
+      -33.46719,
+      -70.67686
+     ]
+    }
+   ]
+  },
+  {
+   "dia": 17,
+   "nombre": "JUEVES",
+   "nota": "",
+   "actividades": [
+    {
+     "hora": "09:30",
+     "capitan": "Luis Flores",
+     "grupo": "Grupo general",
+     "direccion": "Antofagasta / San Alfonso",
+     "territorio": "40",
+     "tipo": "predicacion",
+     "calles": false,
+     "terr": [
+      40
+     ],
+     "mapsq": "Antofagasta / San Alfonso, Santiago, Chile",
+     "coord": [
+      -33.46646,
+      -70.67304
+     ]
+    },
+    {
+     "hora": "19:00",
+     "capitan": "Keudis Andrade",
+     "grupo": "Grupo general",
+     "direccion": "Ramón Subercaseaux / Longaví",
+     "territorio": "43",
+     "tipo": "predicacion",
+     "calles": false,
+     "terr": [
+      43
+     ],
+     "mapsq": "Ramón Subercaseaux / Longaví, Santiago, Chile",
+     "coord": [
+      -33.47062,
+      -70.67251
+     ]
+    }
+   ]
+  },
+  {
+   "dia": 18,
+   "nombre": "VIERNES",
+   "nota": "",
+   "actividades": [
+    {
+     "hora": "09:30",
+     "capitan": "José Tuarez",
+     "grupo": "Grupo general",
+     "direccion": "Antofagasta / San Alfonso",
+     "territorio": "36",
+     "tipo": "predicacion",
+     "calles": false,
+     "terr": [
+      36
+     ],
+     "mapsq": "Antofagasta / San Alfonso, Santiago, Chile",
+     "coord": [
+      -33.46646,
+      -70.67304
+     ]
+    },
+    {
+     "hora": "19:00",
+     "capitan": "Keudis Andrade",
+     "grupo": "Grupo general",
+     "direccion": "Manuel de Amat / San Alfonso",
+     "territorio": "41",
+     "tipo": "predicacion",
+     "calles": false,
+     "terr": [
+      41
+     ],
+     "mapsq": "Manuel de Amat / San Alfonso, Santiago, Chile",
+     "coord": [
+      -33.46834,
+      -70.67299
+     ]
+    }
+   ]
+  },
+  {
+   "dia": 19,
+   "nombre": "SABADO",
+   "nota": "",
+   "actividades": [
+    {
+     "hora": "09:30",
+     "capitan": "Raúl Palacios",
+     "grupo": "Grupo 1",
+     "direccion": "",
+     "territorio": "45",
+     "tipo": "predicacion",
+     "calles": false,
+     "terr": [
+      45
+     ],
+     "mapsq": "",
+     "coord": null
+    },
+    {
+     "hora": "09:30",
+     "capitan": "Jorge Morales",
+     "grupo": "Grupo 2",
+     "direccion": "",
+     "territorio": "29",
+     "tipo": "predicacion",
+     "calles": false,
+     "terr": [
+      29
+     ],
+     "mapsq": "",
+     "coord": null
+    },
+    {
+     "hora": "09:30",
+     "capitan": "Mervin Martínez",
+     "grupo": "Grupo 3",
+     "direccion": "",
+     "territorio": "49",
+     "tipo": "predicacion",
+     "calles": false,
+     "terr": [
+      49
+     ],
+     "mapsq": "",
+     "coord": null
+    },
+    {
+     "hora": "09:30",
+     "capitan": "Raúl Varas",
+     "grupo": "Grupo 4",
+     "direccion": "",
+     "territorio": "42",
+     "tipo": "predicacion",
+     "calles": false,
+     "terr": [
+      42
+     ],
+     "mapsq": "",
+     "coord": null
+    },
+    {
+     "hora": "09:30",
+     "capitan": "Keudis Andrade",
+     "grupo": "Grupo 5",
+     "direccion": "",
+     "territorio": "46,47",
+     "tipo": "predicacion",
+     "calles": false,
+     "terr": [
+      46,
+      47
+     ],
+     "mapsq": "",
+     "coord": null
+    },
+    {
+     "hora": "17:00",
+     "capitan": "Francisco Carrasco",
+     "grupo": "Grupo general",
+     "direccion": "Antofagasta / Exposición",
+     "territorio": "38",
+     "tipo": "predicacion",
+     "calles": false,
+     "terr": [
+      38
+     ],
+     "mapsq": "Antofagasta / Exposición, Santiago, Chile",
+     "coord": [
+      -33.46666,
+      -70.67897
+     ]
+    }
+   ]
+  },
+  {
+   "dia": 20,
+   "nombre": "DOMINGO",
+   "nota": "",
+   "actividades": [
+    {
+     "hora": "12:00",
+     "capitan": "Keudis Andrade",
+     "grupo": "Grupo general",
+     "direccion": "Salón Salvador San Fuentes 2493",
+     "territorio": "CALLES",
+     "tipo": "predicacion",
+     "calles": true,
+     "terr": [],
+     "mapsq": "Salón Salvador San Fuentes 2493, Santiago, Chile",
+     "coord": [
+      -33.45174,
+      -70.67521
+     ]
+    }
+   ]
+  },
+  {
+   "dia": 21,
+   "nombre": "LUNES",
+   "nota": "",
+   "actividades": [
+    {
+     "hora": "09:30",
+     "capitan": "Francisco Vilchez",
+     "grupo": "Grupo general",
+     "direccion": "Toesca / Unión Latinoamericana",
+     "territorio": "15",
+     "tipo": "predicacion",
+     "calles": false,
+     "terr": [
+      15
+     ],
+     "mapsq": "Toesca / Unión Latinoamericana, Santiago, Chile",
+     "coord": [
+      -33.45566,
+      -70.67287
+     ]
+    },
+    {
+     "hora": "19:00-21:00",
+     "capitan": "Cristian Rozas",
+     "grupo": "Cartas por Zoom",
+     "direccion": "",
+     "territorio": "",
+     "tipo": "cartas",
+     "calles": false,
+     "terr": [],
+     "mapsq": "",
+     "coord": null
+    }
+   ]
+  },
+  {
+   "dia": 22,
+   "nombre": "MARTES",
+   "nota": "",
+   "actividades": [
+    {
+     "hora": "09:30",
+     "capitan": "José Tuarez",
+     "grupo": "Grupo general",
+     "direccion": "Club Hípico 421 Depto 707 (Hna Alicia Cisternas)",
+     "territorio": "13",
+     "tipo": "predicacion",
+     "calles": false,
+     "terr": [
+      13
+     ],
+     "mapsq": "Club Hípico 421 Depto 707, Santiago, Chile",
+     "coord": null
+    },
+    {
+     "hora": "17:00",
+     "capitan": "Sin capitán",
+     "grupo": "Grupo general",
+     "direccion": "Las Fucsias 2119 (Familia Carrero)",
+     "territorio": "",
+     "tipo": "predicacion",
+     "calles": false,
+     "terr": [],
+     "mapsq": "Las Fucsias 2119, Santiago, Chile",
+     "coord": null
+    },
+    {
+     "hora": "19:00",
+     "capitan": "Francisco Carrasco",
+     "grupo": "Grupo general",
+     "direccion": "Las Fucsias 2119 (Familia Carrero)",
+     "territorio": "54",
+     "tipo": "predicacion",
+     "calles": false,
+     "terr": [
+      54
+     ],
+     "mapsq": "Las Fucsias 2119, Santiago, Chile",
+     "coord": null
+    }
+   ]
+  },
+  {
+   "dia": 23,
+   "nombre": "MIERCOLES",
+   "nota": "",
+   "actividades": [
+    {
+     "hora": "09:30",
+     "capitan": "Eduardo Muñoz",
+     "grupo": "Grupo general",
+     "direccion": "Unión Latinoamericana / Sazié",
+     "territorio": "7",
+     "tipo": "predicacion",
+     "calles": false,
+     "terr": [
+      7
+     ],
+     "mapsq": "Unión Latinoamericana / Sazié, Santiago, Chile",
+     "coord": [
+      -33.45247,
+      -70.67362
+     ]
+    }
+   ]
+  },
+  {
+   "dia": 24,
+   "nombre": "JUEVES",
+   "nota": "",
+   "actividades": [
+    {
+     "hora": "09:30",
+     "capitan": "Jorge Morales",
+     "grupo": "Grupo general",
+     "direccion": "Rondizzoni / Luis Cousiño",
+     "territorio": "52",
+     "tipo": "predicacion",
+     "calles": false,
+     "terr": [
+      52
+     ],
+     "mapsq": "Rondizzoni / Luis Cousiño, Santiago, Chile",
+     "coord": [
+      -33.47024,
+      -70.65967
+     ]
+    },
+    {
+     "hora": "19:00",
+     "capitan": "Junior Pacheco",
+     "grupo": "Cartas presencial",
+     "direccion": "Blanco Cuartín 1619 (Familia Pacheco)",
+     "territorio": "",
+     "tipo": "cartas",
+     "calles": false,
+     "terr": [],
+     "mapsq": "Blanco Cuartín 1619, Santiago, Chile",
+     "coord": null
+    }
+   ]
+  },
+  {
+   "dia": 25,
+   "nombre": "VIERNES",
+   "nota": "",
+   "actividades": [
+    {
+     "hora": "11:00",
+     "capitan": "José Tuarez",
+     "grupo": "Grupo general",
+     "direccion": "San Dionisio / Bascuñán Guerrero",
+     "territorio": "55",
+     "tipo": "predicacion",
+     "calles": false,
+     "terr": [
+      55
+     ],
+     "mapsq": "San Dionisio / Bascuñán Guerrero, Santiago, Chile",
+     "coord": [
+      -33.47191,
+      -70.67166
+     ]
+    },
+    {
+     "hora": "19:00",
+     "capitan": "Francisco Carrasco",
+     "grupo": "Cartas por Zoom",
+     "direccion": "",
+     "territorio": "",
+     "tipo": "cartas",
+     "calles": false,
+     "terr": [],
+     "mapsq": "",
+     "coord": null
+    }
+   ]
+  },
+  {
+   "dia": 26,
+   "nombre": "SABADO",
+   "nota": "",
+   "actividades": [
+    {
+     "hora": "09:30",
+     "capitan": "Raúl Palacios",
+     "grupo": "Grupo 1",
+     "direccion": "",
+     "territorio": "11",
+     "tipo": "predicacion",
+     "calles": false,
+     "terr": [
+      11
+     ],
+     "mapsq": "",
+     "coord": null
+    },
+    {
+     "hora": "09:30",
+     "capitan": "Jorge Morales",
+     "grupo": "Grupo 2",
+     "direccion": "",
+     "territorio": "26",
+     "tipo": "predicacion",
+     "calles": false,
+     "terr": [
+      26
+     ],
+     "mapsq": "",
+     "coord": null
+    },
+    {
+     "hora": "09:30",
+     "capitan": "Guillermo Naveas",
+     "grupo": "Grupo 3",
+     "direccion": "",
+     "territorio": "31",
+     "tipo": "predicacion",
+     "calles": false,
+     "terr": [
+      31
+     ],
+     "mapsq": "",
+     "coord": null
+    },
+    {
+     "hora": "09:30",
+     "capitan": "Raúl Varas",
+     "grupo": "Grupo 4",
+     "direccion": "",
+     "territorio": "56",
+     "tipo": "predicacion",
+     "calles": false,
+     "terr": [
+      56
+     ],
+     "mapsq": "",
+     "coord": null
+    },
+    {
+     "hora": "09:30",
+     "capitan": "Keudis Andrade",
+     "grupo": "Grupo 5",
+     "direccion": "",
+     "territorio": "56",
+     "tipo": "predicacion",
+     "calles": false,
+     "terr": [
+      56
+     ],
+     "mapsq": "",
+     "coord": null
+    }
+   ]
+  },
+  {
+   "dia": 27,
+   "nombre": "DOMINGO",
+   "nota": "",
+   "actividades": [
+    {
+     "hora": "12:00",
+     "capitan": "Cristian Rozas",
+     "grupo": "Grupo general",
+     "direccion": "Salón Salvador San Fuentes 2493",
+     "territorio": "CALLES",
+     "tipo": "predicacion",
+     "calles": true,
+     "terr": [],
+     "mapsq": "Salón Salvador San Fuentes 2493, Santiago, Chile",
+     "coord": [
+      -33.45174,
+      -70.67521
+     ]
+    }
+   ]
+  },
+  {
+   "dia": 28,
+   "nombre": "LUNES",
+   "nota": "",
+   "actividades": [
+    {
+     "hora": "09:30",
+     "capitan": "José Tuarez",
+     "grupo": "Grupo general",
+     "direccion": "Salvador Sanfuentes 2493 (Salón del Reino)",
+     "territorio": "4",
+     "tipo": "predicacion",
+     "calles": false,
+     "terr": [
+      4
+     ],
+     "mapsq": "Salvador Sanfuentes 2493, Santiago, Chile",
+     "coord": [
+      -33.45174,
+      -70.67521
+     ]
+    },
+    {
+     "hora": "19:00-21:00",
+     "capitan": "Cristian Rozas",
+     "grupo": "Cartas por Zoom",
+     "direccion": "",
+     "territorio": "",
+     "tipo": "cartas",
+     "calles": false,
+     "terr": [],
+     "mapsq": "",
+     "coord": null
+    }
+   ]
+  },
+  {
+   "dia": 29,
+   "nombre": "MARTES",
+   "nota": "",
+   "actividades": [
+    {
+     "hora": "09:30",
+     "capitan": "José Tuarez",
+     "grupo": "Grupo general",
+     "direccion": "Plaza Manuel Rodríguez",
+     "territorio": "5",
+     "tipo": "predicacion",
+     "calles": false,
+     "terr": [
+      5
+     ],
+     "mapsq": "Plaza Manuel Rodríguez, Santiago, Chile",
+     "coord": [
+      -33.45139,
+      -70.66518
+     ]
+    },
+    {
+     "hora": "17:00",
+     "capitan": "Mervin Martínez",
+     "grupo": "Grupo general",
+     "direccion": "Club Hípico 1528 Dpto. 1118 (Familia Martínez)",
+     "territorio": "",
+     "tipo": "predicacion",
+     "calles": false,
+     "terr": [],
+     "mapsq": "Club Hípico 1528 Dpto. 1118, Santiago, Chile",
+     "coord": null
+    },
+    {
+     "hora": "19:00",
+     "capitan": "Mervin Martínez",
+     "grupo": "Grupo general",
+     "direccion": "Club Hípico 1528 Dpto. 1118 (Familia Martínez)",
+     "territorio": "51",
+     "tipo": "predicacion",
+     "calles": false,
+     "terr": [
+      51
+     ],
+     "mapsq": "Club Hípico 1528 Dpto. 1118, Santiago, Chile",
+     "coord": null
+    }
+   ]
+  },
+  {
+   "dia": 30,
+   "nombre": "MIERCOLES",
+   "nota": "",
+   "actividades": [
+    {
+     "hora": "09:30",
+     "capitan": "José Tuarez",
+     "grupo": "Grupo general",
+     "direccion": "Antofagasta / San Alfonso",
+     "territorio": "37",
+     "tipo": "predicacion",
+     "calles": false,
+     "terr": [
+      37
+     ],
+     "mapsq": "Antofagasta / San Alfonso, Santiago, Chile",
+     "coord": [
+      -33.46646,
+      -70.67304
+     ]
+    }
+   ]
+  },
+  {
+   "dia": 31,
+   "nombre": "JUEVES",
+   "nota": "",
+   "actividades": [
+    {
+     "hora": "09:30",
+     "capitan": "Jorge Morales",
+     "grupo": "Grupo general",
+     "direccion": "Plaza Latorre",
+     "territorio": "10",
+     "tipo": "predicacion",
+     "calles": false,
+     "terr": [
+      10
+     ],
+     "mapsq": "Plaza Latorre, Santiago, Chile",
+     "coord": null
+    },
+    {
+     "hora": "19:00",
+     "capitan": "Sin capitán",
+     "grupo": "Zoom",
+     "direccion": "",
+     "territorio": "",
+     "tipo": "cartas",
+     "calles": false,
+     "terr": [],
+     "mapsq": "",
+     "coord": null
+    }
+   ]
   }
  ]
 }
